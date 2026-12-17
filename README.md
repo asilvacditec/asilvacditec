@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Aparecido Silva
 
-<!--
-**asilvacditec/asilvacditec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database Administrator based in São Paulo, Brazil, with over 20 years of experience working with Oracle databases, Linux/Unix environments, and enterprise infrastructure.
 
-Here are some ideas to get you started:
+My work focuses on keeping critical databases reliable, observable, and easier to operate — from day-to-day administration and troubleshooting to automation with PL/SQL and Shell scripts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- **Oracle Database** — administration, PL/SQL development, performance diagnostics, and lab provisioning
+- **Linux/Unix** — enterprise environments, Shell scripting, and operational automation
+- **PostgreSQL** — ongoing study and hands-on exploration
+- **Tools from my repositories** — ASH analysis, Oracle scripts, log management, and database provisioning
+
+## Featured projects
+
+- **[ashv](https://github.com/asilvacditec/ashv)** — Oracle ASH viewer and lab provisioning tools, including DBCA workflows and environment setup scripts.
+- **[dev-oracle](https://github.com/asilvacditec/dev-oracle)** — PL/SQL packages, procedures, and SQL development utilities for everyday Oracle work.
+- **[orascripts](https://github.com/asilvacditec/orascripts)** — practical Oracle administration scripts.
+- **[oracle-logrotate](https://github.com/asilvacditec/oracle-logrotate)** — Shell automation for Oracle log management.
+
+## Currently
+
+- Building and documenting Oracle lab provisioning tools
+- Deepening my PostgreSQL knowledge
+- Improving my technical English for international collaboration
+
+## Connect
+
+- GitHub: [@asilvacditec](https://github.com/asilvacditec)
+- Curriculum: https://asilvacditec.wixsite.com/curriculum
